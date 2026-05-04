@@ -1,0 +1,22 @@
+.greeting-card {
+  padding: 1.25rem 1.5rem;
+  border-radius: 14px;
+  border: 1px solid var(--strata-border-hover);
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 0 40px rgba(167, 139, 250, 0.08);
+}
+
+.greeting-card__line {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  color: var(--strata-text);
+}
+
+.greeting-card__line strong {
+  color: var(--strata-accent);
+  font-weight: 600;
+}
